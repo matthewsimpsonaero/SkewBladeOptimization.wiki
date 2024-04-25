@@ -27,3 +27,5 @@ To determine the optimal airfoils at each elemental Reynolds and Mach number, a 
 
 Once these values are supplied. The algorithm will run for each blade element sequentially. During the execution, two files will be generated. Generational_Best.txt will contain the best-performing airfoil for each generation. Results.txt will contain the final airfoil selected for that element.
 
+## QBlade_Pitch_Optimizer.m (Twist selection)
+
