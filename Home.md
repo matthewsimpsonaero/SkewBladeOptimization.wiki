@@ -6,17 +6,19 @@ This wiki provides detailed instructions on conducting skew blade optimization f
 
 The structure of the files in the repo are as follows
 
-- **@Airfoil**: Contains the airfoil generaton code to generate the airfoil shape from the NACA 4/5 series values to provide to XFOIL
-- **@Xfoil**: Contains the matlab scripts that run Xfoil
-- **Archive**: Contains old scripts used for debugging and methodology planning
-- **Code Outputs**: Contains output files from `Blade_optimizer.m`
-- **Genetic Algorithm Functions**: Contains functions for use in the genetic algorithm such as `Generate_Inital_Population.m` and `Generate_Offspring.m` 
-- **How To Images**: Contains images used in this WIKI
-- **Images**: Contains images used in the generation of the AIAA Paper
-- **Initalization Functions**: Contains functions for use in `Blade_optimizer.m` such as `Plot_Reynolds_Number.m` and `Generate_Chord_Plot.m`
-- **Paper Scripts**: Contains scripts used in generating figures for the AIAA Paper
-- **Pitch Optimization Functions**: Contains functions used in `QBlade_Pitch_Optimizer.m` such as `plotObjectiveFunction.m`
-- **Pitch Optimization Functions**: Contains functions used in `QBlade_Pitch_Optimizer.m` such as `plotObjectiveFunction.m`
+- **[@Airfoil](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/%40Airfoil)**: Contains the airfoil generaton code to generate the airfoil shape from the NACA 4/5 series values to provide to XFOIL
+- **[@Xfoil](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/%40XFOIL)**: Contains the matlab scripts that run Xfoil
+- **[Archive](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/Archive)**: Contains old scripts used for debugging and methodology planning
+- **[Code Outputs](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/Code%20Outputs)**: Contains output files from `Blade_optimizer.m`
+- **[Genetic Algorithm Functions](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/Genetic%20Algorithm%20Functions)**: Contains functions for use in the genetic algorithm such as `Generate_Inital_Population.m` and `Generate_Offspring.m` 
+- **[How To Images](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/How%20To%20Images)**: Contains images used in this WIKI
+- **[Images](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/Images)**: Contains images used in the generation of the AIAA Paper
+- **[Initalization Functions](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/Initalization%20Functions)**: Contains functions for use in `Blade_optimizer.m` such as `Plot_Reynolds_Number.m` and `Generate_Chord_Plot.m`
+- **[Paper Scripts](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/Paper%20Scripts)**: Contains scripts used in generating figures for the AIAA Paper
+- **[Pitch Optimization Functions](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/Pitch%20Optimization%20Functions)**: Contains functions used in `QBlade_Pitch_Optimizer.m` such as `plotObjectiveFunction.m`
+- **[QBlade Simulations](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/QBlade%20Simulations)**: Contains QBlade project files for the experimental turbines
+- **[Twist Optimization (1200 Airfoils/ 20 Deg/ 30 Deg)](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/Twist%20Optimization%2020%20Deg)**: Contains QBlade outputs for use in `QBlade_Pitch_Optimizer.m`
+- **[XFOIL](https://github.com/matthewsimpsonaero/SkewBladeOptimization/tree/main/XFOIL)**: Local Version of XFOIL
 
 ## Getting Started with `Blade_optimizer.m` (Airfoil Selector)
 
