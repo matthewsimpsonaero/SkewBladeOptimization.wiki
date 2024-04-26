@@ -158,6 +158,7 @@ The Objecitve function will then run sweeping across candidate pitch values, sum
 
 ```matlab
 for i = 1:length(pitch_range)
+sum_across_azimtuh = 0;
 for theta = 1:360
 phi_function_deg = @(theta_deg) interp1(theta_deg_vec, phi_vector_deg, theta_deg, 'spline');
 alpha_deg = phi_function_deg(theta) - candidate_pitches(i);
@@ -166,7 +167,11 @@ Cl_val = interp1(alpha_data_deg, Cl_data, alpha_deg, 'spline', 'extrap');
 termlambda_r^3 * a_prime(theta+1) * (1 - a(theta+1)) * (1 - ((Cd_val / Cl_val) * cotd(phi_function_deg(theta))));
 sum_across_azimtuh = sum_across_azimtuh + term;
 end
+totalObjectiveFunction(i) = sum_across_azimuth
 end
+
+[val,idx] = max(totalObjectiveFunction);
+best_pitch = pitch_range(idx);
 ```
 
 The following output will be generated along with the point of maximum objective function value, which coorisponds to the best pitch for that element. Repeat this process for each element until a new pitch distrobution for the blade has been determined. It may also be benifical to implment a best fit curve through the data to remove any simulation irregularities and smooth the pitch curve.
